@@ -1,19 +1,39 @@
-## Hi there, I'm Amrit Ray 👋
+<div align="center">
 
-Backend & Distributed Systems developer focused on **Java 21**, **Spring Boot**, **Spring Cloud**, and **Microservices Architecture**.
+![Amrit Ray](./card.svg)
+
+<br />
 
 ### 🛠️ Tech Stack
-- **Languages & Frameworks:** Java 21, Spring Boot, Spring Cloud (Gateway, Eureka, OpenFeign), Resilience4j
-- **Data & Persistence:** MySQL 8.4, Spring Data JPA, Pessimistic & Optimistic Locking, Transactional Outbox
-- **Infrastructure & Tools:** Docker, Docker Compose, Maven, JUnit 5
 
-### 🚀 Featured Project: Data Center Hardware Allocation & Escrow Lease Platform
-A 5-service **Spring Boot / Spring Cloud** microservices platform with 3 isolated **MySQL 8.4** databases (`catalog_slot_db`, `compliance_db`, `allocation_lease_db`):
-- **Orchestrated Saga & Auto-Compensation:** Multi-step hardware allocation (`Availability -> Compliance (>65% domestic sourcing & grid voltage) -> Slot Lock -> 20/50/30 Escrow Lease -> Confirm`) with automatic slot-unlock compensation on downstream failure.
-- **Resilience4j Circuit Breakers:** Isolates `4xx` business rejections from `5xx` infrastructure outages (`CLOSED -> OPEN -> HALF_OPEN`) with structured `503` fallbacks.
-- **3-Layer Concurrency Control:** `PESSIMISTIC_WRITE` row locks (`SELECT ... FOR UPDATE`), `@Version` optimistic locking, and 15-minute TTL reservation locks with scheduled expiry.
-- **Transactional Outbox & Operations Console:** Exponential-backoff retry relay for guaranteed eventual slot release across outages, paired with a live Operations Console UI.
+**Programming Languages**
 
-<!--
-**Amritray01/AmritRay01** profile README
--->
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**Generative AI & Retrieval**
+
+![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-009688?style=for-the-badge&logo=databricks&logoColor=white)
+![Hybrid Search](https://img.shields.io/badge/Hybrid_Search-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+![BM25](https://img.shields.io/badge/BM25-FF6F00?style=for-the-badge&logo=apachelucene&logoColor=white)
+![Reranking](https://img.shields.io/badge/Reranking-7C3AED?style=for-the-badge&logo=huggingface&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+
+**Backend & APIs**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-0284C7?style=for-the-badge&logo=openapiinitiative&logoColor=white)
+
+**Tools**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+</div>
