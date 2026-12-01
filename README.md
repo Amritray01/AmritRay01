@@ -48,7 +48,7 @@
 
 ### 📂 Featured Projects
 
-#### 1. iyamAI — Regulatory Intelligence & Search Platform
+#### 1. NiyamAI — Regulatory Intelligence & Search Platform
 `FastAPI` · `Qdrant` · `PostgreSQL` · `LangGraph`
 - Built a RAG-based regulatory intelligence platform using dense vector search (HNSW), BM25, Reciprocal Rank Fusion (RRF), and FlashRank reranking for document retrieval.
 - Built automated data ingestion and processing pipelines with multi-page table extraction, header propagation, footnote handling, and structured chunking for document indexing.
