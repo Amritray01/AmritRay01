@@ -12,13 +12,13 @@
 
   <!-- Header -->
   <text x="28" y="66" font-size="18" font-weight="600" fill="#4ec9b0">Amrit Ray</text>
-  <text x="28" y="86" font-size="11.5" fill="#9cdcfe">generative ai · rag &amp; retrieval · backend apis · distributed systems</text>
+  <text x="28" y="86" font-size="11.5" fill="#9cdcfe">generative ai · rag &amp; retrieval · backend apis · databases &amp; cloud</text>
   <text x="692" y="66" font-size="11" fill="#569cd6" text-anchor="end">@Amritray01</text>
 
   <line x1="28" y1="102" x2="692" y2="102" stroke="#3c3c3c" stroke-width="1"/>
 
   <!-- Section Title -->
-  <text x="28" y="124" font-size="10" font-weight="600" fill="#c586c0" letter-spacing="1.5">// CORE FOCUS &amp; FEATURED WORK</text>
+  <text x="28" y="124" font-size="10" font-weight="600" fill="#c586c0" letter-spacing="1.5">// CORE FOCUS &amp; TECH STACK</text>
 
   <!-- 2x2 Grid -->
   <rect x="28" y="138" width="664" height="274" rx="4" fill="#252526" stroke="#3c3c3c" stroke-width="1"/>
@@ -27,47 +27,51 @@
 
   <!-- Cell 1: Generative AI & Retrieval -->
   <text x="46" y="164" font-size="12.5" font-weight="600" fill="#dcdcaa">generative_ai &amp; retrieval</text>
-  <text x="46" y="184" font-size="10.5" fill="#d4d4d4">End-to-end RAG pipelines combining dense</text>
-  <text x="46" y="200" font-size="10.5" fill="#d4d4d4">embeddings with BM25 hybrid search and</text>
-  <text x="46" y="216" font-size="10.5" fill="#d4d4d4">cross-encoder reranking for high precision.</text>
-  <rect x="46" y="234" width="44" height="18" rx="3" fill="#1e1e1e" stroke="#569cd6" stroke-width="0.8"/>
-  <text x="68" y="246" font-size="9.5" fill="#9cdcfe" text-anchor="middle">LLMs</text>
-  <rect x="96" y="234" width="40" height="18" rx="3" fill="#1e1e1e" stroke="#569cd6" stroke-width="0.8"/>
-  <text x="116" y="246" font-size="9.5" fill="#9cdcfe" text-anchor="middle">RAG</text>
-  <rect x="142" y="234" width="46" height="18" rx="3" fill="#1e1e1e" stroke="#569cd6" stroke-width="0.8"/>
-  <text x="165" y="246" font-size="9.5" fill="#9cdcfe" text-anchor="middle">BM25</text>
-  <rect x="194" y="234" width="68" height="18" rx="3" fill="#1e1e1e" stroke="#569cd6" stroke-width="0.8"/>
-  <text x="228" y="246" font-size="9.5" fill="#9cdcfe" text-anchor="middle">LangChain</text>
+  <text x="46" y="184" font-size="10.5" fill="#d4d4d4">RAG pipelines using dense HNSW search,</text>
+  <text x="46" y="200" font-size="10.5" fill="#d4d4d4">BM25, Reciprocal Rank Fusion, FlashRank</text>
+  <text x="46" y="216" font-size="10.5" fill="#d4d4d4">reranking, and RAGAS quality evaluation.</text>
+  <rect x="46" y="234" width="40" height="18" rx="3" fill="#1e1e1e" stroke="#569cd6" stroke-width="0.8"/>
+  <text x="66" y="246" font-size="9.5" fill="#9cdcfe" text-anchor="middle">RAG</text>
+  <rect x="92" y="234" width="44" height="18" rx="3" fill="#1e1e1e" stroke="#569cd6" stroke-width="0.8"/>
+  <text x="114" y="246" font-size="9.5" fill="#9cdcfe" text-anchor="middle">BM25</text>
+  <rect x="142" y="234" width="68" height="18" rx="3" fill="#1e1e1e" stroke="#569cd6" stroke-width="0.8"/>
+  <text x="176" y="246" font-size="9.5" fill="#9cdcfe" text-anchor="middle">LangGraph</text>
+  <rect x="216" y="234" width="68" height="18" rx="3" fill="#1e1e1e" stroke="#569cd6" stroke-width="0.8"/>
+  <text x="250" y="246" font-size="9.5" fill="#9cdcfe" text-anchor="middle">FlashRank</text>
 
   <!-- Cell 2: Backend & API Engineering -->
   <text x="378" y="164" font-size="12.5" font-weight="600" fill="#dcdcaa">backend &amp; rest_apis</text>
-  <text x="378" y="184" font-size="10.5" fill="#d4d4d4">Low-latency async services and RESTful</text>
-  <text x="378" y="200" font-size="10.5" fill="#d4d4d4">APIs built for AI inference, data workflows,</text>
-  <text x="378" y="216" font-size="10.5" fill="#d4d4d4">and containerized production deployments.</text>
+  <text x="378" y="184" font-size="10.5" fill="#d4d4d4">RESTful APIs and multi-tenant workflows</text>
+  <text x="378" y="200" font-size="10.5" fill="#d4d4d4">with JWT auth, RBAC, ticket lifecycle,</text>
+  <text x="378" y="216" font-size="10.5" fill="#d4d4d4">data ingestion, and search integrations.</text>
   <rect x="378" y="234" width="58" height="18" rx="3" fill="#1e1e1e" stroke="#4ec9b0" stroke-width="0.8"/>
   <text x="407" y="246" font-size="9.5" fill="#4ec9b0" text-anchor="middle">FastAPI</text>
   <rect x="442" y="234" width="56" height="18" rx="3" fill="#1e1e1e" stroke="#4ec9b0" stroke-width="0.8"/>
   <text x="470" y="246" font-size="9.5" fill="#4ec9b0" text-anchor="middle">Node.js</text>
   <rect x="504" y="234" width="70" height="18" rx="3" fill="#1e1e1e" stroke="#4ec9b0" stroke-width="0.8"/>
   <text x="539" y="246" font-size="9.5" fill="#4ec9b0" text-anchor="middle">Express.js</text>
+  <rect x="580" y="234" width="38" height="18" rx="3" fill="#1e1e1e" stroke="#4ec9b0" stroke-width="0.8"/>
+  <text x="599" y="246" font-size="9.5" fill="#4ec9b0" text-anchor="middle">JWT</text>
 
-  <!-- Cell 3: Data Center Allocation Platform -->
-  <text x="46" y="301" font-size="12.5" font-weight="600" fill="#dcdcaa">hardware_allocation_saga</text>
-  <text x="46" y="321" font-size="10.5" fill="#d4d4d4">5-service microservices platform with Saga</text>
-  <text x="46" y="337" font-size="10.5" fill="#d4d4d4">compensation, Resilience4j circuit breakers,</text>
-  <text x="46" y="353" font-size="10.5" fill="#d4d4d4">pessimistic locks &amp; transactional outbox.</text>
-  <rect x="46" y="371" width="44" height="18" rx="3" fill="#1e1e1e" stroke="#ce9178" stroke-width="0.8"/>
-  <text x="68" y="383" font-size="9.5" fill="#ce9178" text-anchor="middle">Saga</text>
-  <rect x="96" y="371" width="84" height="18" rx="3" fill="#1e1e1e" stroke="#ce9178" stroke-width="0.8"/>
-  <text x="138" y="383" font-size="9.5" fill="#ce9178" text-anchor="middle">Resilience4j</text>
-  <rect x="186" y="371" width="52" height="18" rx="3" fill="#1e1e1e" stroke="#ce9178" stroke-width="0.8"/>
-  <text x="212" y="383" font-size="9.5" fill="#ce9178" text-anchor="middle">Outbox</text>
+  <!-- Cell 3: Databases & Cloud -->
+  <text x="46" y="301" font-size="12.5" font-weight="600" fill="#dcdcaa">databases &amp; cloud</text>
+  <text x="46" y="321" font-size="10.5" fill="#d4d4d4">Relational, vector, and full-text stores</text>
+  <text x="46" y="337" font-size="10.5" fill="#d4d4d4">for hybrid indexing, metadata filtering,</text>
+  <text x="46" y="353" font-size="10.5" fill="#d4d4d4">and cloud-hosted application backends.</text>
+  <rect x="46" y="371" width="38" height="18" rx="3" fill="#1e1e1e" stroke="#ce9178" stroke-width="0.8"/>
+  <text x="65" y="383" font-size="9.5" fill="#ce9178" text-anchor="middle">AWS</text>
+  <rect x="90" y="371" width="52" height="18" rx="3" fill="#1e1e1e" stroke="#ce9178" stroke-width="0.8"/>
+  <text x="116" y="383" font-size="9.5" fill="#ce9178" text-anchor="middle">Qdrant</text>
+  <rect x="148" y="371" width="64" height="18" rx="3" fill="#1e1e1e" stroke="#ce9178" stroke-width="0.8"/>
+  <text x="180" y="383" font-size="9.5" fill="#ce9178" text-anchor="middle">ChromaDB</text>
+  <rect x="218" y="371" width="64" height="18" rx="3" fill="#1e1e1e" stroke="#ce9178" stroke-width="0.8"/>
+  <text x="250" y="383" font-size="9.5" fill="#ce9178" text-anchor="middle">Postgres</text>
 
-  <!-- Cell 4: Languages & DevOps -->
+  <!-- Cell 4: Languages & Tooling -->
   <text x="378" y="301" font-size="12.5" font-weight="600" fill="#dcdcaa">languages &amp; tooling</text>
-  <text x="378" y="321" font-size="10.5" fill="#d4d4d4">Strong systems &amp; scripting foundation across</text>
-  <text x="378" y="337" font-size="10.5" fill="#d4d4d4">Python, C++, SQL, and JS, backed by Docker,</text>
-  <text x="378" y="353" font-size="10.5" fill="#d4d4d4">Git workflows, and API testing via Postman.</text>
+  <text x="378" y="321" font-size="10.5" fill="#d4d4d4">Application and frontend tooling across</text>
+  <text x="378" y="337" font-size="10.5" fill="#d4d4d4">Python, C++, SQL, JS, and React, with</text>
+  <text x="378" y="353" font-size="10.5" fill="#d4d4d4">Docker containers, Git, and Postman.</text>
   <rect x="378" y="371" width="54" height="18" rx="3" fill="#1e1e1e" stroke="#c586c0" stroke-width="0.8"/>
   <text x="405" y="383" font-size="9.5" fill="#c586c0" text-anchor="middle">Python</text>
   <rect x="438" y="371" width="38" height="18" rx="3" fill="#1e1e1e" stroke="#c586c0" stroke-width="0.8"/>
